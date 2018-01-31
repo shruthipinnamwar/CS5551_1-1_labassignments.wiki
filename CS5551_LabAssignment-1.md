@@ -76,7 +76,7 @@ Have put the screenshots of analytics graph under documentation directory in the
 ***
 
 Partner's wiki : Member name Siddipeta Bhargavi Reddy
-## https://github.com/BhargaviSiddipeta/CS5551_Team1_labassignments
+## https://github.com/BhargaviSiddipeta/CS551_LabAssignment1/wiki
 
 
 ***
