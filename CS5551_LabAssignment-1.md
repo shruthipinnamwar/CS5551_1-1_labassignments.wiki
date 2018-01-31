@@ -25,6 +25,8 @@
 
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/HELLO%20WORLD.PNG)
 
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/hello%20world%20final.PNG)
+
 Hello World!" displayed in the app running on the emulator.
 
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Hello_world.PNG)
