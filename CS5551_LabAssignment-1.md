@@ -1,4 +1,17 @@
-# Created Hello World App in android and briefly summarize the steps in the wiki page
+
+***
+
+***
+
+# CS5551 Advanced Software Engineering
+# LAB ASSIGNMENT #1
+***
+
+***
+
+
+
+# 1.Created Hello World App in android and briefly summarize the steps in the wiki page
 
 * In the Create New Project window, enter the following values:
 * Application Name and Company Domain.
@@ -25,23 +38,29 @@ Hello World!" displayed in the app running on the emulator.
 
 # 2. Created GitHub Account.
 Create a repository by name "CS5551_1-1_labassignments"
-Created 2 (Source and Documentation) directories in local GitHuband push it to remote
-
+## https://github.com/shruthipinnamwar/CS5551_1-1_labassignments
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/lab1wiki.PNG)
+### Created 2 (Source and Documentation) directories in local GitHuband push it to remote
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/lab2github.PNG)
 ***
 
 ***
 
 
-# 3.Created a board, 3 iterations, 5 tasks. Analytics graph : 
+# 3.Created a board, 3 iterations, 5 tasks.
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/lab1board.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/lab1burndown2.PNG)
+## Analytics graph : 
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/Zenhub.PNG)
 ***
 
 
 ***
-# 4.Created a wiki page for your lab assignment through GitHub. 
+# 4.Created a wiki page for lab assignment through GitHub. 
+[](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/lab1wiki.PNG)
 Have put the screenshots of analytics graph under documentation directory in the local and synchronized it to remote GitHub
-
-
+!
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/lab2github.PNG)
 
 
 
@@ -53,6 +72,9 @@ Have put the screenshots of analytics graph under documentation directory in the
 ![](https://github.com/shruthipinnamwar/demo2/blob/master/BankATM.PNG)
 ***
 ***
+
+Partner's wiki : Member name Siddipeta Bhargavi Reddy
+## https://github.com/BhargaviSiddipeta/CS5551_Team1_labassignments
 
 
 ***
