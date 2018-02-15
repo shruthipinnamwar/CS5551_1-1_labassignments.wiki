@@ -24,7 +24,7 @@ Used Google sign in API Oauth2.0 to create Google login to application
 # Code
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/google%20login%20code.PNG)
 ***
-#Login/Register
+# Login/Register
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/signupemailmain.PNG)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/loginregister.PNG)
 # Code
