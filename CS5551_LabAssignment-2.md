@@ -13,4 +13,12 @@ Login to your application using Social login by using any of the OAuth 2.0 Servi
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/google%20login%20code.PNG)
 ***
 #Login/Register
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/signupemailmain.PNG)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/loginregister.PNG)
+# Code
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/loginregistercode.PNG)
+# Logging Verification using Local Storage
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/loggedin.PNG)
+# Code For Local Storage
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/loginregistercode.PNG)
+
