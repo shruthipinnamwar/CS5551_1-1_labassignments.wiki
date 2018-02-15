@@ -60,4 +60,4 @@ Used Bootstrap Template and Wrote down some custom css classes and JQUERY for be
 Used JS lint Tool for code quality check. Had some warings
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/jslint.PNG)
 
-
+Partner's Wiki link https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/wiki
