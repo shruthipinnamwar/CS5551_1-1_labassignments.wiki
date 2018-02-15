@@ -44,4 +44,21 @@ This page is a Mashup page use any of the web services listed in references belo
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p12%20rotate.PNG)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p14analysis.PNG)
 
+***
+
+***
+# 3.About and Contact Pages
+## About
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/about.PNG)
+## Contact
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/contact%20us.PNG)
+
+***
+# 4.User Interface
+Used Bootstrap Template and Wrote down some custom css classes and JQUERY for better look and feel and UX
+***
+# 5.User Interface
+Used JS lint Tool for code quality check. Had some warings
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/jslint.PNG)
+
 
