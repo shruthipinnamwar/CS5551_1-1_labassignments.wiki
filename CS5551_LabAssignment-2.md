@@ -9,6 +9,9 @@
                     ###  3. Gave URL as input to Kairos API for Face Detection. and then
                     ### 4. Using Kairos (Knowledge Services APi) API for photo Analysis Displayed the result of Analysis 
                            like Age Gender Nationality etc
+                        5. Used Google sign in API Oauth2.0 to create Google login to application
+                        6.Stored users credentials using local storage during register and fetched for login again
+
                     
 
 
