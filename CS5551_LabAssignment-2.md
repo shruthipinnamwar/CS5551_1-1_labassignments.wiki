@@ -1,0 +1,16 @@
+
+***
+# LAB ASSIGNMENT-2
+# Mashup Application for Image Editing And Image Analysis Using KAiros and FS Client APIs
+
+***
+# 1.Login and Register Pagesa)OAuth Login & RegistrationCreate 
+Login to your application using Social login by using any of the OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google, LinkedIn, Yahoo, Twitter, Instagram, etc.)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/googlesign.PNG)
+
+***
+# Code
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/google%20login%20code.PNG)
+***
+#Login/Register
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/loginregister.PNG)
