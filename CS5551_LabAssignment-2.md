@@ -3,6 +3,17 @@
 # LAB ASSIGNMENT-2
 # Mashup Application for Image Editing And Image Analysis Using KAiros and FS Client APIs
 
+### Implementation : 
+                    ### 1. Used FS Client API to Edit and crop images and 
+                    ### 2. Fetched the URL from FS Client API's Response 
+                    ###  3. Gave URL as input to Kairos API for Face Detection. and then
+                    ### 4. Using Kairos (Knowledge Services APi) API for photo Analysis Displayed the result of Analysis 
+                           like Age Gender Nationality etc
+                    
+
+
+
+
 ***
 # 1.Login and Register Pagesa)OAuth Login & RegistrationCreate 
 Login to your application using Social login by using any of the OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google, LinkedIn, Yahoo, Twitter, Instagram, etc.)
