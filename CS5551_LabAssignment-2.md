@@ -22,3 +22,28 @@ Login to your application using Social login by using any of the OAuth 2.0 Servi
 # Code For Local Storage
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/loginregistercode.PNG)
 
+
+# .Home Page 
+This page is a Mashup page use any of the web services listed in references below Make sure that at least one of the service should be from Knowledge services
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/home1.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/home2.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/home3.PNG)
+****
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p1.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p2.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p3.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p4.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p5.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p6.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p7.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p8.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p9.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p10crop.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p11circle.PNG)
+
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p12%20rotate.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/p9.PNG)
+
+
+
+
