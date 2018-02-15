@@ -15,7 +15,8 @@
 
 
 ***
-# 1.Login and Register Pagesa)OAuth Login & RegistrationCreate 
+# 1.Login and Register Pages OAuth Login & RegistrationCreate 
+Used Google sign in API Oauth2.0 to create Google login to application
 
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/googlesign.PNG)
 
