@@ -22,6 +22,7 @@
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture3.PNG)
 
 ***
+## Used Camera hardware feature of smart phone if user want to take pictures and upload
  ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/cam1.PNG)                  
 
 ***
