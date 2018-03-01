@@ -18,6 +18,7 @@
 ### 4. Using Imagga(Knowledge Services APi) API for photo Analysis and tagging
 ### 5. Used Google sign in API Oauth2.0 to create Google login to application
 # References: https://docs.imagga.com/ 
+#Code SNippets : [here](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Source/MainActivity.java), [here](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Source/UploadStatusReceiver.java) and [here](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Source/EntryActivity.java)
 
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/mainact1.PNG)
 
