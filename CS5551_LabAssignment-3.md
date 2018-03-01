@@ -36,6 +36,10 @@
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/firebase%20permissiom.PNG)
 
 
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/firebase.PNG)
+
+
+
 ###  The android application analyses your uploaded image and gives you the related tags.
 # Implementation :
 ###  Used file stack api for image uploading Imagga api for image analysis and tagging. You can upload images from FAcebook,Instagram, Dropbox Your device or even take pictures from phone
