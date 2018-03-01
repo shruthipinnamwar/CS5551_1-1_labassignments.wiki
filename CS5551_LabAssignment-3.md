@@ -1,7 +1,12 @@
 ***
 # LAB ASSIGNMENT-3
 # Android Application for Image Analysis Using Imagga and File upload using File Stack APIs
-
+# Objective
+### Create sign up and login activities
+### Implement OAuth login
+### Use Machine Learning API
+### Firebase cloud service
+### Use any smart phone hardware feature 
 # Use Case :
 ###  The android application analyses your uploaded image and gives you the related tags.
 # Implementation :
@@ -68,4 +73,6 @@
 ![](https://github.com/shruthipinnamwar/CS551-TheFixers/blob/master/Documentation/off15.PNG)
 
 ***
-
+### Patrner's wiki: 
+### Bhargavi Reddy Siddipeta
+### https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/wiki
