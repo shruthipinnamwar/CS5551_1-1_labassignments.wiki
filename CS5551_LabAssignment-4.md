@@ -1,7 +1,13 @@
-# ICP6  
+# CS5551_LabAssignment 4
 # Objective : Ionic application using "Tabs" Ionic Template
 ***
 # Features: Login an registration pages
+2.Home page
+3.Testing
+4.Plugin 
+5.Performance:
+6.Deployment:
+7.User Interface:
 
 ***
 
@@ -27,4 +33,4 @@
 ***
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/Capture2.PNG)
 
-## Partner's wiki : Bhargavi Siddipeta https://github.com/BhargaviSiddipeta/InClassProgramming_6/wiki
+## Partner's wiki : Bhargavi Siddipeta 
