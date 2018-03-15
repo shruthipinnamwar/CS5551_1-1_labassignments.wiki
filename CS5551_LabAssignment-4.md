@@ -35,12 +35,11 @@ This application is created using ionic framework which is a mashup of two appli
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/6.PNG)
 
 
+## code for sign up
 
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/Capture3.PNG)
 ***
 
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/Capture4.PNG)
-***
-![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/Capture2.PNG)
 
 ## Partner's wiki : Bhargavi Siddipeta 
