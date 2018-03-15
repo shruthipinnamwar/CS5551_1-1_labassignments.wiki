@@ -1,7 +1,17 @@
 # CS5551_LabAssignment 4
-
-This application is created using ionic framework which is a mashup of two applications, places api ang google map api.
-
+ 
+# Objective 
+### Login and Registration Pages:
+### Home page:The Page should be Mashup of at least Two Web Services 
+# Features:
+### This application is created using ionic framework which is a mashup of two applications, places api and google map api.
+#  Steps:
+### 1.Create a hybrid Ionic application with tabs template: $ionic start myApp tabs
+### 2.Open the App  in Brackets
+### 3.Edit the www/pages/about  to include login page
+### 4.Edit the www/pages/home to include registeration page
+### 5.$ cd myApp
+### 6. To test on web "$ ionic serve"
 
 ## Sign up- sign in
 
