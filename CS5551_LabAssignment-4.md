@@ -42,4 +42,4 @@ This application is created using ionic framework which is a mashup of two appli
 
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/Capture4.PNG)
 
-## Partner's wiki : Bhargavi Siddipeta 
+## Partner's wiki : https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/wiki
