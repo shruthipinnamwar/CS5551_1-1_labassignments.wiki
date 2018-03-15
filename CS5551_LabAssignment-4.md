@@ -42,4 +42,28 @@ This application is created using ionic framework which is a mashup of two appli
 
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/Capture4.PNG)
 
+
+## karma jasmine
+
+Used Karma and Jasmine unit test cases to validate the following.
+    a)Mobile Number - Mobile number must contain exactly 10 digits and Zero must not be the first digit
+    b)Email ID      - EmailID must contain "@" symbol
+    c)Password      - Password must exceed 3 characters
+
+### code snippet
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/7.PNG)
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/8.PNG)
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/9.PNG)
+
+## YSlow grading
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/10.PNG)
+
+## YSlow Statistics
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/11.PNG)
+
 ## Partner's wiki : https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/wiki
