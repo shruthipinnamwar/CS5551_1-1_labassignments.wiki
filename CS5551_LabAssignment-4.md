@@ -60,6 +60,14 @@ Used Karma and Jasmine unit test cases to validate the following.
 
 ## YSlow grading
 
+
+Grades web page based on one of three predefined ruleset or a user-defined ruleset
+It offers suggestions for improving the page's performance
+Summarizes the page's components
+Displays statistics about the page
+
+
+
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment4/blob/master/Documentation/10.PNG)
 
 ## YSlow Statistics
