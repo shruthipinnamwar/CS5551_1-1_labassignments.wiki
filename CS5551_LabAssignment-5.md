@@ -30,6 +30,10 @@ CS5551_LabAssignment 5
 ## npm install --save socket.io
 
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture3.PNG)
+
+# Setting up Node Application
+## Below is the sample code for package.json
+
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture4.PNG)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture5.PNG)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture6.PNG)
