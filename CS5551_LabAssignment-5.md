@@ -5,6 +5,17 @@ CS5551_LabAssignment 5
 
 # Source Code : [https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/commit/d9f3282c47b567813d4bb62df8de75976579ec1a](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/commit/d9f3282c47b567813d4bb62df8de75976579ec1a)
 
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/googlesign.PNG)
+
+***
+# Code
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/google%20login%20code.PNG)
+***
+# Login/Register
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/signupemailmain.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/loginregister.PNG)
+# Code
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/loginregistercode.PNG)
 
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture1.PNG)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture2.PNG)
