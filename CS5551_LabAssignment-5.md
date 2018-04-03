@@ -42,3 +42,6 @@ CS5551_LabAssignment 5
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/WhatsApp%20Image%202018-04-02%20at%207.27.13%20PM.jpeg)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/WhatsApp%20Image%202018-04-02%20at%207.27.14%20PM%20(1).jpeg)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/WhatsApp%20Image%202018-04-02%20at%207.27.14%20PM.jpeg)
+
+
+# Partners Wiki: https://github.com/BhargaviSiddipeta/CS551_LabAssignment5/wiki
