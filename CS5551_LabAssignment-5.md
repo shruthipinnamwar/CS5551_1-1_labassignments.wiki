@@ -1,0 +1,19 @@
+CS5551_LabAssignment 5
+# Chat app that uses MongoDB and Socket.io
+
+
+
+# Source Code : [https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/commit/d9f3282c47b567813d4bb62df8de75976579ec1a](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/commit/d9f3282c47b567813d4bb62df8de75976579ec1a)
+
+
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture1.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture2.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture3.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture4.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture5.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture6.PNG)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture7.PNG)
+
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/WhatsApp%20Image%202018-04-02%20at%207.27.13%20PM.jpeg)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/WhatsApp%20Image%202018-04-02%20at%207.27.14%20PM%20(1).jpeg)
+![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/WhatsApp%20Image%202018-04-02%20at%207.27.14%20PM.jpeg)
