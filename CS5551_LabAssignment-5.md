@@ -24,10 +24,10 @@ CS5551_LabAssignment 5
 
 # Install packages by running below commands
 
-npm install --save express
-npm install --save mongoose
-npm install --save body-parser
-npm install --save socket.io
+## npm install --save express
+## npm install --save mongoose
+## npm install --save body-parser
+## npm install --save socket.io
 
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture3.PNG)
 ![](https://github.com/shruthipinnamwar/CS5551_1-1_labassignments/blob/master/Documentation/Capture4.PNG)
